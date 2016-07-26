@@ -1,1 +1,1 @@
-Le projet 101 a pour but de développer un moteur de jeu basique pour des jeux de type minecraft. Il sera réalisé en C++, avec des scripts en lua. Il est prévu d'utiliser des fichiers 3d spécifiques, du fait des structures cubiques utilisées.
+Le projet 101 a pour but de développer un moteur de jeu basique pour des jeux de type minecraft. Il sera réalisé en C++, avec des scripts en lua. Il est prévu d'utiliser des fichiers 3d spécifiques, du fait des structures cubiques utilisées. Le jeu utilise la SDL et OpenGL. 
